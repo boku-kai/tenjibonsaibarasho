@@ -1,0 +1,24 @@
+{
+ "id": "w148",
+ "repo": "tenjibonsaibarasho",
+ "repository": "https://github.com/boku-kai/tenjibonsaibarasho",
+ "title": "天治本催馬楽抄",
+ "writer": "",
+ "script": "仮名",
+ "era": "平安",
+ "country": "日本",
+ "license": {
+  "images": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+  "text": "CC0 1.0 (README・JSON)"
+ },
+ "images": [],
+ "books": [],
+ "card": {
+  "file": "card.jpg",
+  "source": "https://colbase.nich.go.jp/collection_items/tnm/B-1713",
+  "license": "CC BY 4.0 互換 (ColBase 利用規約)",
+  "artist": "",
+  "credit": "ColBase (東京国立博物館、部分)"
+ }
+}
